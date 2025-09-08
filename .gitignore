@@ -1,3 +1,4 @@
 .env
 seen_ids.json
 sent_messages.json
+config.json
